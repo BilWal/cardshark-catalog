@@ -21,9 +21,10 @@
 </head>
 <body>
 
-<h1>CardShark — Card Catalog Format</h1>
-<p class="sub">The CardShark iOS app fetches this catalog to power the "Add from Catalog" picker.
-Manually maintained. → <a href="card-catalog.json">card-catalog.json</a></p>
+<h1>CardShark — Catalog Format</h1>
+<p class="sub">The CardShark iOS app fetches these catalogs over HTTPS (with ETag caching) to power
+"Add from Catalog" and automatic stackable portal offers.
+→ <a href="card-catalog.json">card-catalog.json</a> · <a href="offers-catalog.json">offers-catalog.json</a></p>
 
 <div class="note">
   <strong>Not financial advice.</strong> Reward rates change often. These entries are a curated
@@ -52,6 +53,7 @@ and falls back to its bundled copy if the file is missing, malformed, or unreach
   <tr><td><code>isPointsBase</code> <span class="req">*</span></td><td>bool</td><td>true → <code>baseRate</code> is points/$; false → cashback fraction.</td></tr>
   <tr><td><code>hasAnnualFee</code></td><td>bool?</td><td>Ranking tiebreaker (prefer no-fee on ties).</td></tr>
   <tr><td><code>tintColorHex</code></td><td>string?</td><td><code>#RRGGBB</code>. Invalid values are replaced with a default color.</td></tr>
+  <tr><td><code>applyURL</code></td><td>string?</td><td>Optional <code>https://</code> referral/affiliate link (non-HTTPS values are stripped).</td></tr>
   <tr><td><code>rules</code></td><td>[Rule]</td><td>Category bonus rules (may be empty).</td></tr>
 </table>
 
@@ -67,6 +69,8 @@ and falls back to its bundled copy if the file is missing, malformed, or unreach
   <tr><td><code>capExhausted</code></td><td>bool?</td><td>User toggle (leave false in the catalog).</td></tr>
   <tr><td><code>capNote</code></td><td>string?</td><td>Free text, e.g. "$1,500/qtr".</td></tr>
   <tr><td><code>isExcluded</code></td><td>bool?</td><td>Bonus excluded at some merchants (rare).</td></tr>
+  <tr><td><code>excludesSuperstores</code></td><td>bool?</td><td>Skips Walmart, Target, Costco, Sam's Club, and BJ's for supermarket rules.</td></tr>
+  <tr><td><code>merchantNameMatch</code></td><td>string?</td><td>Comma-separated merchant filter (e.g. <code>"Exxon, Mobil"</code>) for partner-only bonuses.</td></tr>
 </table>
 
 <h2>Rate semantics</h2>

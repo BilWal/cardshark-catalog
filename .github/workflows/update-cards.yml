@@ -1,0 +1,53 @@
+name: Update Card Catalog
+
+on:
+  schedule:
+    # 1st of every month at 09:00 UTC (catches Q1/Q2/Q3/Q4 rotating categories + issuer updates).
+    - cron: "0 9 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh card-catalog.json via Gemini + Google Search
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/update_catalog.py --target cards --summary-file /tmp/summary.md
+
+      - name: Validate updated card catalog
+        run: python3 scripts/validate.py cards
+
+      - name: Load PR summary
+        id: summary
+        run: |
+          {
+            echo "body<<EOF"
+            echo "## Automated Card Catalog Update"
+            echo ""
+            cat /tmp/summary.md
+            echo ""
+            echo "---"
+            echo "Validated against \`scripts/validate.py\`. Review the diff and merge to publish to GitHub Pages."
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: refresh card-catalog.json"
+          branch: chore/update-card-catalog
+          delete-branch: true
+          title: "chore: refresh card-catalog.json"
+          body: ${{ steps.summary.outputs.body }}
+          add-paths: card-catalog.json
