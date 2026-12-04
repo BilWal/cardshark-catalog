@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "offers": [
+    {
+      "merchantMatch": "Macy's, Macys",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Link your card and activate in Rakuten before paying in-store (excludes BOPIS). Verify live rate in Rakuten.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "CVS",
+      "title": "Rakuten In-Store Cash Back",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before checkout with a linked Visa, Mastercard, or Amex. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Famous Footwear",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate the in-store offer on your linked card in Rakuten before paying. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Sally Beauty",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate the in-store offer in Rakuten before checkout. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Carhartt",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate on a linked card in Rakuten before paying at the register. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "ASICS",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten on your linked card before paying. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Cole Haan",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before checkout. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "UGG",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten on your linked card before checkout. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Torrid",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before paying in-store. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "maurices",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before paying in-store. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Theory",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten on a linked card before checkout. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Sportsman's Warehouse, Sportsmans Warehouse",
+      "title": "Rakuten In-Store & Online",
+      "source": "rakuten",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before paying at the register. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/in-store",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Shell",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim the station offer in Upside before pumping and pay with your linked card. Exact ¢/gal varies by location.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "BP, Amoco",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim in Upside before pumping and pay with a linked card. Exact ¢/gal varies by station.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Circle K",
+      "title": "Upside Gas & Convenience",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim in Upside before paying; check app for both fuel and convenience store offers at this location.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Sunoco",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim in Upside before pumping. Exact ¢/gal varies by station.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Marathon",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim in Upside before pumping. Exact ¢/gal varies by station.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Valero",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim in Upside before pumping. Exact ¢/gal varies by station.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Exxon, Mobil",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Available at participating Exxon/Mobil locations — check Upside before pumping.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Phillips 66, Conoco, 76",
+      "title": "Upside Gas Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim in Upside before pumping. Exact ¢/gal varies by station.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Casey's, Caseys, Murphy USA, Murphy Express, Gulf, QuickChek",
+      "title": "Upside Fuel & Convenience",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Check Upside for participating fuel and convenience offers at this location before paying.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back on gas"
+    },
+    {
+      "merchantMatch": "Wendy's, Wendys",
+      "title": "Upside Dining Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.05,
+      "notes": "Available at participating franchise locations — check and claim in Upside before paying.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back"
+    },
+    {
+      "merchantMatch": "Taco Bell, KFC, Pizza Hut",
+      "title": "Upside Dining Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.05,
+      "notes": "Available at participating locations — check and claim in Upside before ordering.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back"
+    },
+    {
+      "merchantMatch": "Domino's, Dominos",
+      "title": "Upside Dining Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.05,
+      "notes": "Available at participating locations — claim in Upside before paying.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back"
+    },
+    {
+      "merchantMatch": "Jersey Mike's, Jersey Mikes",
+      "title": "Upside Dining Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.05,
+      "notes": "Available at participating locations — claim in Upside before paying.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Get bonus cash back"
+    },
+    {
+      "merchantMatch": "Walmart",
+      "title": "Ibotta In-Store Offers",
+      "source": "ibotta",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Item-specific rebates — link your Walmart account or scan your receipt in Ibotta after checkout.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Target",
+      "title": "Ibotta In-Store Offers",
+      "source": "ibotta",
+      "channel": "both",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Item-specific rebates — link Target Circle or scan your receipt in Ibotta after shopping.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Kroger, Ralphs, Fred Meyer, Fry's, King Soopers, Harris Teeter",
+      "title": "Ibotta Grocery Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select item offers in Ibotta and scan your receipt or link your loyalty card.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Safeway, Albertsons, Shaw's, Shaws, Acme",
+      "title": "Ibotta Grocery Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select item offers in Ibotta and link your loyalty account or upload your receipt.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Publix, H-E-B, HEB, Sprouts, Whole Foods",
+      "title": "Ibotta Grocery Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select eligible grocery item offers in Ibotta and scan your receipt after checkout.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Stop & Shop, ShopRite, Wegmans, Giant, Food Lion, Hannaford, Big Y, Price Chopper",
+      "title": "Ibotta Grocery Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select eligible grocery item offers in Ibotta and link your loyalty card or scan your receipt.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Meijer, Hy-Vee, Schnucks, Weis, Winn-Dixie",
+      "title": "Ibotta Grocery Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select eligible grocery offers in Ibotta and upload your receipt after paying.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Costco, Sam's Club, Sams Club, BJ's, BJs Wholesale",
+      "title": "Ibotta Wholesale Club Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select eligible bulk-item offers in Ibotta and scan your receipt after checkout.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Walgreens, CVS, Rite Aid",
+      "title": "Ibotta Pharmacy Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select eligible health/household item offers in Ibotta and scan your receipt after checkout.",
+      "actionURL": "https://home.ibotta.com"
+    },
+    {
+      "merchantMatch": "Dollar General, Dollar Tree",
+      "title": "Ibotta In-Store Offers",
+      "source": "ibotta",
+      "channel": "inStore",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Select eligible household item offers in Ibotta and scan your receipt after checkout.",
+      "actionURL": "https://home.ibotta.com"
+    }
+  ]
+}
