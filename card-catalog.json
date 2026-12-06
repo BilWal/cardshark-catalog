@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-07-07T00:00:00Z",
+  "generatedAt": "2026-12-06T17:09:00Z",
   "cards": [
     {
       "displayName": "Amex Gold",
@@ -111,8 +111,8 @@
       "rules": [
         { "category": "dining",    "rate": 0.03, "isPoints": false, "hasCap": false },
         { "category": "drugstore", "rate": 0.03, "isPoints": false, "hasCap": false },
-        { "category": "gas",       "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "5% rotating Q3 2026 (gas & EV charging), up to $1,500/qtr combined; activate each quarter at Chase.com" },
-        { "category": "transit",   "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "5% rotating Q3 2026 (public transit), up to $1,500/qtr combined; activate each quarter at Chase.com" }
+        { "category": "grocery",   "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "excludesSuperstores": true, "capNote": "5% rotating Q4 2026 (grocery stores, excl. Walmart & Target), up to $1,500/qtr combined; activate by Dec 14 at Chase.com" },
+        { "category": "dining",    "rate": 0.07, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "7% total Q4 2026 dining (3% base dining + 4% rotating bonus), up to $1,500/qtr combined; activate by Dec 14 at Chase.com" }
       ]
     },
     {
@@ -225,9 +225,7 @@
       "hasAnnualFee": false,
       "tintColorHex": "#FF9F0A",
       "rules": [
-        { "category": "gas",       "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "5% rotating Q3 2026 (gas & EV charging), up to $1,500/qtr combined; activate each quarter at Discover.com" },
-        { "category": "transit",   "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "5% rotating Q3 2026 (public transit), up to $1,500/qtr combined; activate each quarter" },
-        { "category": "drugstore", "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "5% rotating Q3 2026 (drugstores), up to $1,500/qtr combined; activate each quarter" }
+        { "category": "dining",    "rate": 0.05, "isPoints": false, "hasCap": true, "requiresActivation": true, "isActiveThisQuarter": false, "capNote": "5% rotating Q4 2026 (restaurants, plus entertainment & utilities), up to $1,500/qtr combined; activate at Discover.com" }
       ]
     },
     {
