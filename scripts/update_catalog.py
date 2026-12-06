@@ -26,7 +26,7 @@ from pathlib import Path
 from validate import validate_cards, validate_offers
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 CARDS_PROMPT = """\
 You maintain `card-catalog.json` for the CardShark iOS app (a U.S. credit card rewards optimizer).

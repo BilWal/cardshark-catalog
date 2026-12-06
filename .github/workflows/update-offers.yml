@@ -5,6 +5,11 @@ on:
     # Weekly on Mondays at 09:00 UTC.
     - cron: "0 9 * * 1"
   workflow_dispatch:
+    inputs:
+      model:
+        description: "Gemini model override (optional)"
+        required: false
+        default: "gemini-3.5-flash-lite"
 
 permissions:
   contents: write
@@ -23,6 +28,7 @@ jobs:
       - name: Refresh offers-catalog.json via Gemini + Google Search
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ github.event.inputs.model || 'gemini-3.5-flash-lite' }}
         run: python3 scripts/update_catalog.py --target offers --summary-file /tmp/summary.md
 
       - name: Validate updated offers catalog
