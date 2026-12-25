@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T17:15:00Z",
+  "generatedAt": "2026-12-25T18:25:00Z",
   "offers": [
     {
       "merchantMatch": "Macy's, Macys",
@@ -958,17 +958,6 @@
       "actionURL": "https://ibotta.com/search?q=CVS"
     },
     {
-      "merchantMatch": "Rite Aid",
-      "title": "Ibotta Pharmacy Offers",
-      "source": "ibotta",
-      "channel": "inStore",
-      "category": "drugstore",
-      "rewardType": "percentBack",
-      "rate": 0.02,
-      "notes": "Select eligible health/household item offers in Ibotta and scan your receipt after checkout.",
-      "actionURL": "https://ibotta.com/search?q=Rite+Aid"
-    },
-    {
       "merchantMatch": "Duane Reade",
       "title": "Ibotta Pharmacy Offers",
       "source": "ibotta",
@@ -1110,6 +1099,138 @@
       "rate": 0.02,
       "notes": "Compare airline, hotel, and bank shopping portals (Capital One Shopping, AAdvantage eShopping, Chase, Rakuten) before checkout.",
       "actionURL": "https://www.cashbackmonitor.com/cashback-store/marriott/"
+    },
+    {
+      "merchantMatch": "Chewy",
+      "title": "Rakuten Online Cash Back",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "other",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before checkout at chewy.com (autoship/Rx exclusions may apply). Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/chewy",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "PetSmart",
+      "title": "Rakuten Online Cash Back",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "other",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before checkout at petsmart.com. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/petsmart",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Booking.com",
+      "title": "Rakuten Online Travel",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "travel",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Start from Rakuten before booking eligible stays on Booking.com; credits after travel is completed.",
+      "actionURL": "https://www.rakuten.com/shop/booking",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Hotels.com",
+      "title": "Rakuten Online Travel",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "travel",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Start from Rakuten before booking eligible stays on Hotels.com. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/hotels",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Staples",
+      "title": "Rakuten Online Cash Back",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "other",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before checkout at staples.com (select tech/gift cards excluded). Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/staples",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Home Depot",
+      "title": "Rakuten Online Cash Back",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "other",
+      "rewardType": "percentBack",
+      "rate": 0.01,
+      "notes": "Select home decor & categories eligible via Rakuten online (appliances/lumber often excluded). Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/homedepot",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Lowe's, Lowes",
+      "title": "Rakuten Online Cash Back",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "other",
+      "rewardType": "percentBack",
+      "rate": 0.01,
+      "notes": "Activate in Rakuten before ordering on lowes.com (category exclusions apply). Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/lowes",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Nordstrom",
+      "title": "Rakuten Online Cash Back",
+      "source": "rakuten",
+      "channel": "online",
+      "category": "other",
+      "rewardType": "percentBack",
+      "rate": 0.02,
+      "notes": "Activate in Rakuten before checkout at nordstrom.com. Verify live rate in app.",
+      "actionURL": "https://www.rakuten.com/shop/nordstrom",
+      "referralBonusText": "New to Rakuten? Earn a welcome bonus"
+    },
+    {
+      "merchantMatch": "Schnucks",
+      "title": "Upside Grocery Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "category": "grocery",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim the grocery offer in Upside before paying with a linked card at participating Schnucks locations.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Earn a bonus on your first claim"
+    },
+    {
+      "merchantMatch": "Giant Eagle",
+      "title": "Upside Grocery Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "category": "grocery",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim the grocery offer in Upside before paying with a linked card at participating Giant Eagle stores.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Earn a bonus on your first claim"
+    },
+    {
+      "merchantMatch": "Weis Markets, Weis",
+      "title": "Upside Grocery Cash Back",
+      "source": "upside",
+      "channel": "inStore",
+      "category": "grocery",
+      "rewardType": "percentBack",
+      "rate": 0.03,
+      "notes": "Claim the grocery offer in Upside before checkout at participating Weis locations.",
+      "actionURL": "https://www.upside.com",
+      "referralBonusText": "New to Upside? Earn a bonus on your first claim"
     }
   ]
 }
